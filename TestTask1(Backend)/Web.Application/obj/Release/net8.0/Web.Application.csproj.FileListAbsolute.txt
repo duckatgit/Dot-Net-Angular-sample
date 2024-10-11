@@ -1,0 +1,15 @@
+D:\TestTask\Web.Application\bin\Release\net8.0\Web.Application.deps.json
+D:\TestTask\Web.Application\bin\Release\net8.0\Web.Application.dll
+D:\TestTask\Web.Application\bin\Release\net8.0\Web.Application.pdb
+D:\TestTask\Web.Application\bin\Release\net8.0\Web.Domain.dll
+D:\TestTask\Web.Application\bin\Release\net8.0\Web.Domain.pdb
+D:\TestTask\Web.Application\obj\Release\net8.0\Web.Application.csproj.AssemblyReference.cache
+D:\TestTask\Web.Application\obj\Release\net8.0\Web.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\TestTask\Web.Application\obj\Release\net8.0\Web.Application.AssemblyInfoInputs.cache
+D:\TestTask\Web.Application\obj\Release\net8.0\Web.Application.AssemblyInfo.cs
+D:\TestTask\Web.Application\obj\Release\net8.0\Web.Application.csproj.CoreCompileInputs.cache
+D:\TestTask\Web.Application\obj\Release\net8.0\Web.Appl.6218106C.Up2Date
+D:\TestTask\Web.Application\obj\Release\net8.0\Web.Application.dll
+D:\TestTask\Web.Application\obj\Release\net8.0\refint\Web.Application.dll
+D:\TestTask\Web.Application\obj\Release\net8.0\Web.Application.pdb
+D:\TestTask\Web.Application\obj\Release\net8.0\ref\Web.Application.dll

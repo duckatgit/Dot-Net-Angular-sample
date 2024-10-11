@@ -1,0 +1,17 @@
+D:\TestTask\Web.Infrastructure\bin\Release\net8.0\Web.Infrastructure.deps.json
+D:\TestTask\Web.Infrastructure\bin\Release\net8.0\Web.Infrastructure.dll
+D:\TestTask\Web.Infrastructure\bin\Release\net8.0\Web.Infrastructure.pdb
+D:\TestTask\Web.Infrastructure\bin\Release\net8.0\Web.Application.dll
+D:\TestTask\Web.Infrastructure\bin\Release\net8.0\Web.Domain.dll
+D:\TestTask\Web.Infrastructure\bin\Release\net8.0\Web.Application.pdb
+D:\TestTask\Web.Infrastructure\bin\Release\net8.0\Web.Domain.pdb
+D:\TestTask\Web.Infrastructure\obj\Release\net8.0\Web.Infrastructure.csproj.AssemblyReference.cache
+D:\TestTask\Web.Infrastructure\obj\Release\net8.0\Web.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\TestTask\Web.Infrastructure\obj\Release\net8.0\Web.Infrastructure.AssemblyInfoInputs.cache
+D:\TestTask\Web.Infrastructure\obj\Release\net8.0\Web.Infrastructure.AssemblyInfo.cs
+D:\TestTask\Web.Infrastructure\obj\Release\net8.0\Web.Infrastructure.csproj.CoreCompileInputs.cache
+D:\TestTask\Web.Infrastructure\obj\Release\net8.0\Web.Infr.59F9D258.Up2Date
+D:\TestTask\Web.Infrastructure\obj\Release\net8.0\Web.Infrastructure.dll
+D:\TestTask\Web.Infrastructure\obj\Release\net8.0\refint\Web.Infrastructure.dll
+D:\TestTask\Web.Infrastructure\obj\Release\net8.0\Web.Infrastructure.pdb
+D:\TestTask\Web.Infrastructure\obj\Release\net8.0\ref\Web.Infrastructure.dll

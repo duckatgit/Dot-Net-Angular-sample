@@ -1,0 +1,157 @@
+.user-list-container {
+  padding: 20px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+}
+
+.header-section {
+  margin-bottom: 15px;
+}
+
+.user_list {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-field {
+  width: 300px;
+}
+
+.add-btn {
+  display: inline-flex;
+  align-items: center;
+}
+
+.table-container {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th.mat-header-cell,
+td.mat-cell {
+  padding: 10px 16px;
+  text-align: left;
+}
+
+th.mat-header-cell {
+  font-weight: bold;
+}
+
+button.mat-icon-button {
+  margin-right: 8px;
+}
+
+.mat-icon {
+  color: #1976d2;
+}
+
+.mat-icon:hover {
+  color: #0d47a1;
+}
+
+.mat-row.mat-no-data-row td {
+  text-align: center;
+  font-style: italic;
+  color: #9e9e9e;
+  padding: 20px;
+}
+
+.edit_button {
+  width: 39px;
+  margin: 7px;
+  border-radius: 7px;
+  border: 1px solid gray;
+  padding-top: 3px;
+}
+
+.delete_button {
+  width: 39px;
+  border-radius: 7px;
+  border: 1px solid gray;
+  padding-top: 3px;
+}
+
+.icon {
+  color: #e30808;
+}
+
+.header-container {
+  background-color: #f8f9fa;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.header-container .d-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-container h5 {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+  color: #343a40;
+}
+
+.action-section {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.add-button {
+  font-size: 14px;
+  padding: 8px 16px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.no_result {
+  font-size: 18px !important;
+}
+
+.search-input {
+  width: 300px;
+  margin: 0;
+  height: 42px !important;
+}
+
+.input_search {
+  height: 40px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid gray;
+}
+
+mat-form-field {
+  width: 100%;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .search-field {
+    width: 100%;
+  }
+
+  .user_list {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  th.mat-header-cell,
+  td.mat-cell {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  button.mat-icon-button {
+    margin-right: 4px;
+  }
+}

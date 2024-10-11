@@ -1,0 +1,53 @@
+.user-form-card {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.user-form-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+  color: #3f51b5;
+  margin-bottom: 20px;
+}
+
+.form-field {
+  margin-bottom: 16px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.button-container {
+  text-align: right;
+  margin-top: 20px;
+}
+
+button {
+  font-size: 16px;
+  padding: 10px 20px;
+}
+
+@media (max-width: 600px) {
+  .user-form-card {
+    padding: 10px;
+  }
+
+  .user-form-title {
+    font-size: 20px;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px 0;
+  }
+}
+
+.cancel {
+  margin-right: 10px;
+}

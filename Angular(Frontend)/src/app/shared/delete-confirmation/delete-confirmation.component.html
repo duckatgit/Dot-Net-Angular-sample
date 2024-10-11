@@ -1,0 +1,39 @@
+<div class="delete-confirmation-dialog">
+    <header class="dialog-header">
+        <h2 class="dialog-title">Confirm Delete</h2>
+        <button class="close-button" (click)="dialogRef.close()">
+            <svg xmlns="http://www.w3.org/2000/svg" class="close-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+    </header>
+    <div class="icon-container">
+        <svg width="60" height="60" viewBox="0 0 133 133" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="66.5" cy="66.5" r="66.5" fill="#FFF2F2" />
+            <circle cx="66.5" cy="66.5" r="49.5" fill="#FFE0E0" />
+            <g filter="url(#filter0_d_1003_87)">
+                <path d="M50 84.861C50 87.8006 52.3998 90.2051 55.3334 90.2051H76.6668C79.6003 90.2051 82 87.8006 82 84.861V54.0513H50V84.861ZM86 46.0171H76L72.6519 42H59.3482L56 46.0171H46V50.0342H86V46.0171Z" fill="#DD1E1E" />
+            </g>
+            <defs>
+                <filter id="filter0_d_1003_87" x="11" y="11" width="110" height="118.205" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                    <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+                    <feOffset dy="4" />
+                    <feGaussianBlur stdDeviation="17.5" />
+                    <feComposite in2="hardAlpha" operator="out" />
+                    <feColorMatrix type="matrix" values="0 0 0 0 0.866667 0 0 0 0 0.117647 0 0 0 0 0.117647 0 0 0 0.3 0" />
+                    <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1003_87" />
+                    <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1003_87" result="shape" />
+                </filter>
+            </defs>
+        </svg>
+    </div>
+    <div class="dialog-content">
+        <h2 class="dialog-question">Are you sure?</h2>
+        <p class="dialog-description">{{ content }}</p>
+    </div>
+    <div class="dialog-actions">
+        <button (click)="onClick(false)" class="cancel-button">No</button>
+        <button (click)="onClick(true)" class="confirm-button">Yes</button>
+    </div>
+</div>

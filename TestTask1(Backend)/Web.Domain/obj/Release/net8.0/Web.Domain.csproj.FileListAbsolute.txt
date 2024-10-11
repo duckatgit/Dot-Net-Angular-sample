@@ -1,0 +1,12 @@
+D:\TestTask\Web.Domain\bin\Release\net8.0\Web.Domain.deps.json
+D:\TestTask\Web.Domain\bin\Release\net8.0\Web.Domain.dll
+D:\TestTask\Web.Domain\bin\Release\net8.0\Web.Domain.pdb
+D:\TestTask\Web.Domain\obj\Release\net8.0\Web.Domain.csproj.AssemblyReference.cache
+D:\TestTask\Web.Domain\obj\Release\net8.0\Web.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\TestTask\Web.Domain\obj\Release\net8.0\Web.Domain.AssemblyInfoInputs.cache
+D:\TestTask\Web.Domain\obj\Release\net8.0\Web.Domain.AssemblyInfo.cs
+D:\TestTask\Web.Domain\obj\Release\net8.0\Web.Domain.csproj.CoreCompileInputs.cache
+D:\TestTask\Web.Domain\obj\Release\net8.0\Web.Domain.dll
+D:\TestTask\Web.Domain\obj\Release\net8.0\refint\Web.Domain.dll
+D:\TestTask\Web.Domain\obj\Release\net8.0\Web.Domain.pdb
+D:\TestTask\Web.Domain\obj\Release\net8.0\ref\Web.Domain.dll

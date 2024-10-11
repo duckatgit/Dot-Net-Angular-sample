@@ -1,0 +1,16 @@
+.container-fluid {
+  background-color: #f2ebe5;
+}
+nav.navbar.navbar-expand-lg.bg-body-tertiary {
+  padding-top: 0px;
+}
+
+.navbar-nav {
+  font-size: 20px;
+}
+
+.active {
+  background-color: #fff;
+  color: #000000;
+  border-radius: 5px;
+}

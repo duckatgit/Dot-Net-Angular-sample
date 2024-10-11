@@ -1,0 +1,10 @@
+{
+  "_id": "60c72b2f9b1e8b0a28e8b932",
+  "Username": "JohnDoe",
+  "Email": "johndoe@example.com",
+  "PhoneNumber": "1234567890",
+  "Address": "123 Main St, Metropolis, NY",
+  "CreatedDate": "2023-10-07T12:34:56Z",
+  "LastModifiedDate": "2023-10-08T15:10:00Z",
+  "IsDeleted": false
+}

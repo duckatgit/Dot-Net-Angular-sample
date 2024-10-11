@@ -1,0 +1,79 @@
+.delete-confirmation-dialog {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    /* margin: auto; */
+    padding: 20px;
+    text-align: center;
+}
+
+.dialog-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dialog-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.close-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.close-icon {
+    width: 20px;
+    height: 20px;
+    color: #333;
+}
+
+
+.dialog-question {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #333;
+}
+
+.dialog-description {
+    font-size: 0.875rem;
+    color: rgba(0, 0, 0, 0.6);
+    margin: 10px 0;
+}
+
+.dialog-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.cancel-button,
+.confirm-button {
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 0.875rem;
+    cursor: pointer;
+    border: none;
+}
+
+.cancel-button {
+    background-color: #f0f0f0;
+    color: #DD1E1E;
+}
+
+.confirm-button {
+    background-color: #DD1E1E;
+    color: white;
+}
+
+.cancel-button:hover {
+    background-color: #e0e0e0;
+}
+
+.confirm-button:hover {
+    background-color: #c71818;
+}
